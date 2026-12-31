@@ -25,7 +25,7 @@
     "classnames": "^2.2.5",
     "debug": "^2.2.0",
     "he": "^1.1.0",
-    "html-minifier": "^2.1.5",
+    "html-minifier": "^5.8.6",
     "immutable": "^3.8.1",
     "jquery": "^3.0.0",
     "js-beautify": "^1.6.3",
